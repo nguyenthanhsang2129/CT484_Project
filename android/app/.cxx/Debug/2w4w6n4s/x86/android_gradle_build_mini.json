@@ -1,0 +1,20 @@
+{
+  "buildFiles": [
+    "D:\\flutter_0\\flutter\\packages\\flutter_tools\\gradle\\src\\main\\groovy\\CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "C:\\Users\\DELL\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+      "-C",
+      "C:\\Users\\DELL\\Desktop\\freelance\\ct484-Project-PTUD-Di_Dong-lenguyen-dev\\android\\app\\.cxx\\Debug\\2w4w6n4s\\x86",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "C:\\Users\\DELL\\AppData\\Local\\Android\\sdk\\cmake\\3.22.1\\bin\\ninja.exe",
+    "-C",
+    "C:\\Users\\DELL\\Desktop\\freelance\\ct484-Project-PTUD-Di_Dong-lenguyen-dev\\android\\app\\.cxx\\Debug\\2w4w6n4s\\x86",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {}
+}

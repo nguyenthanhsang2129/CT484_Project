@@ -1,0 +1,2 @@
+C:/Users/adjus/project/PTUD-Di_Dong/android/app/.cxx/Debug/3q4t5354/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/adjus/project/PTUD-Di_Dong/android/app/.cxx/Debug/3q4t5354/armeabi-v7a/CMakeFiles/rebuild_cache.dir

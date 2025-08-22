@@ -1,0 +1,2 @@
+D:/freelance/ct484-Project-PTUD-Di_Dong-lenguyen-dev/android/app/.cxx/Debug/5m294663/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/freelance/ct484-Project-PTUD-Di_Dong-lenguyen-dev/android/app/.cxx/Debug/5m294663/arm64-v8a/CMakeFiles/rebuild_cache.dir
